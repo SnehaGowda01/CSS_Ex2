@@ -1,0 +1,42 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 95vh;
+  background: white;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.img {
+  width: 450px;
+  height: 280px;
+  object-fit: cover;
+}
+
+
+.red-double {
+  border: 8px double red;
+}
+
+
+.green-dotted {
+  border: 8px dotted green;
+}
+
+
+.yellow-border {
+  border: 8px solid yellow;
+}
+
+
+.rounded {
+  border: 8px transparent;   
+  border-radius: 100px;       
+  object-fit: cover;
+}
+
